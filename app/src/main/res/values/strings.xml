@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pharmacie de Garde</string>
+    <string name="login_title">Connexion</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="login_error">Email ou mot de passe incorrect</string>
+    <string name="pharmacies_title">Pharmacies de Garde</string>
+    <string name="detail_title">Détail Pharmacie</string>
+    <string name="offline_mode">Mode hors ligne</string>
+    <string name="online_mode">Mode en ligne</string>
+    <string name="error_network">Erreur réseau. Veuillez réessayer.</string>
+    <string name="error_general">Une erreur est survenue.</string>
+    <string name="retry">Réessayer</string>
+    <string name="logout">Déconnexion</string>
+    <string name="no_pharmacies">Aucune pharmacie trouvée</string>
+    <string name="phone_label">Téléphone</string>
+    <string name="address_label">Adresse</string>
+    <string name="id_label">ID</string>
+    <string name="loading">Chargement…</string>
+</resources>
