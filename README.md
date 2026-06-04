@@ -135,8 +135,4 @@ git clone https://github.com/StailiSaad/TP-DE-SYNTH-SE-M206.git
 
 ## Auteur
 
-**Staili Saad** — Développeur Android
-
-**Encadrant :** Mr EL Mernissi Abderazzak
-
-**ISTA NTIC — SAFI | DevOAM — 2025/2026**
+**Staili Saad** 
