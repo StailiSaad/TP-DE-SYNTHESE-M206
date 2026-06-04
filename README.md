@@ -135,4 +135,8 @@ git clone https://github.com/StailiSaad/TP-DE-SYNTH-SE-M206.git
 
 ## Auteur
 
-**Staili Saad** 
+**Saad Staili** 
+
+- 📧 Email : saadstaili1903@gmail.com
+- 💼 LinkedIn : [Saad Staili](https://linkedin.com/in/saad-staili)
+- 🐙 GitHub : [@StailiSaad](https://github.com/StailiSaad)
